@@ -11,3 +11,6 @@ import { renderRootLayout } from "./rootLayout";
 const appRoot = document.getElementById("app")!;
 renderRootLayout(appRoot);
 initRouter(appRoot);
+
+
+/* RAMA DEVELOP/*
