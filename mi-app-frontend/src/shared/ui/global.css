@@ -1,0 +1,19 @@
+/* CSS global/base: reset mínimo, variables de diseño (colores, spacing, tipografía),
+   y estilos base de body/html. Lo importa index.html.
+   Los estilos ESPECÍFICOS de cada componente de shared/ui van en su propio .css
+   (ej: Button.css, Modal.css) o co-ubicados si preferís esa convención. */
+
+:root {
+  --color-primary: #2563eb;
+  --color-danger: #dc2626;
+  --spacing-sm: 8px;
+  --spacing-md: 16px;
+  --font-base: system-ui, sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: var(--font-base);
+}
