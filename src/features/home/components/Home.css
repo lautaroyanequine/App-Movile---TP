@@ -1,0 +1,25 @@
+.home-hero {
+  padding: 24px 16px;
+  text-align: center;
+}
+
+.home-hero__title {
+  font-size: 1.75rem;
+  margin: 0 0 8px;
+}
+
+.home-hero__subtitle {
+  font-size: 1rem;
+  color: #6b6b6b;
+  margin: 0 0 16px;
+}
+
+.home-hero__cta {
+  width: 100%;
+  min-height: 44px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 8px;
+  background: #1db954;
+  color: white;
+}

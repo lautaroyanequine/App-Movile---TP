@@ -4,6 +4,8 @@
     "module": "ESNext",
     "moduleResolution": "Bundler",
     "strict": true,
+    "jsx": "react-jsx",
+    "types": ["node"],
     "baseUrl": "src",
     "paths": {
       "@/*": ["*"],

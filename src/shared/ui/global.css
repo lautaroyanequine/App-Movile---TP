@@ -2,7 +2,13 @@
    y estilos base de body/html. Lo importa index.html.
    Los estilos ESPECÍFICOS de cada componente de shared/ui van en su propio .css
    (ej: Button.css, Modal.css) o co-ubicados si preferís esa convención. */
-
+/* ============================================================
+   BREAKPOINTS DE REFERENCIA (RF8) - usar estos mismos valores
+   en los media queries de CADA feature, para mantener consistencia:
+   - Mobile landscape: min-width: 481px
+   - Tablet:           min-width: 768px
+   - Desktop:          min-width: 1024px
+   ============================================================ */
 :root {
   --color-primary: #2563eb;
   --color-danger: #dc2626;

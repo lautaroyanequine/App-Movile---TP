@@ -5,9 +5,10 @@
 //  - Ejecutás setup global una sola vez (ej: leer sesión guardada, listeners globales).
 // NO metas lógica de negocio ni fetch de features acá: solo orquestación de arranque.
 
-import { initRouter } from "./router";
-import { renderRootLayout } from "./rootLayout";
+import ReactDOM from "react-dom/client";
+import { App } from "./App";
 
-const appRoot = document.getElementById("app")!;
-renderRootLayout(appRoot);
-initRouter(appRoot);
+const rootElement = document.getElementById("app")!;
+const root = ReactDOM.createRoot(rootElement);
+
+root.render(<App />);
